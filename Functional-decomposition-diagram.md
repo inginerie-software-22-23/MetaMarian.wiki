@@ -1,0 +1,1 @@
+![](https://github.com/TudorCosmin/pictures/blob/main/functional_decomposition.jpg)
