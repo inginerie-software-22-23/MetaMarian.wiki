@@ -1,0 +1,1 @@
+![](https://github.com/DutuMaria/Pictures/blob/main/State_diagram.jpg)
