@@ -1,1 +1,1 @@
-![](https://github.com/TudorCosmin/pictures/blob/main/functional_decomposition.jpg)
+![](https://github.com/TudorCosmin/pictures/blob/main/functional_decomposition2.jpg)
