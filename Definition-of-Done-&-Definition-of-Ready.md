@@ -7,7 +7,7 @@ The user story should:
 3.	Focus on 1 specific subject (reasonable in size)
 4.	Have an acceptance criteria defined in order to meet the client’s requirements; in other words, there has been defined a way to test if the functionality works as expected
 5.	Be feasible, meaning that it can be completed in one sprint
-6.	Be sized & have priority discussed by the development team
+6.	Have priority discussed by the development team
 7.	Have dependencies identified (either on other stories or other people)
 8.	Be clear when it comes to doing a demo on it
 
@@ -26,9 +26,11 @@ The user story should:
 ### Definition of Ready
 The sprint should:
 1.	Have a prioritized sprint backlog
-2.	Have all corresponding user stories ready as in the definition of ready (story level)
-3.	Have the work availability (days) known for each team member
-4.	Have the Scrum meetings schedule agreed with the team
+2.	Have each user story sized by the development team
+3.	Have all corresponding user stories ready as in the definition of ready (story level)
+4.	Have the work availability (days) known for each team member
+5.	Have the Scrum meetings schedule agreed with the team
+
 
 ### Definition of Done
 The sprint should:
