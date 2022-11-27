@@ -9,4 +9,4 @@
 7.	 Usability: Data output should be usable by any person from the HR department of the client company. The user should only start the robot (the robot will be unattended);  <br>
 8.	 Extensibility: The robot should be as modular as possible to be able to bring new functionalities to it in the near future in an easy way. For example, in the future the user might want the robot to also automate the reading of data from a picture, not just from a pdf document;  <br>
 9.	 Availability: The robot should be able to run 24/7;  <br>
-10.	 Integrity: The robot should preserve the integrity of the data it works with (for example addresses or names with symbols such as diacritics should be written cor;
+10.	 <b>Integrity</b>: The robot should preserve the integrity of the data it works with (for example addresses or names with symbols such as diacritics should be written correctly);
