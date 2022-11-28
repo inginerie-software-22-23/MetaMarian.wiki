@@ -43,7 +43,7 @@
 
 6.  [**HIGH**] As a HR member I want to automate composing e-mails for new employees with basic information such as: info about their team (manager/mentor name), useful links, course suggestion corresponding to their role.  
 **Acceptance criteria:**
-	- acceptance criteria from user story no. 4 needs to be respected
+	- acceptance criteria from user story no. 5 needs to be respected
 	- useful links should be taken from the excel file
 	- manager has already been assigned by hiring team  
 
