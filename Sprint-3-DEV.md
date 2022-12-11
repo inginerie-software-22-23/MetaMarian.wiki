@@ -1,4 +1,4 @@
-## Important remarks:
+## Important remarks
 Sprint backlog can be found in the Projects section -> [MetaMarian Sprint 3-DEV](https://github.com/orgs/inginerie-software-22-23/projects/86)  
 User stories & acceptance criteria  can also be found in the tickets from the Sprint project
 
