@@ -9,7 +9,7 @@ User stories & acceptance criteria  can also be found in the tickets from the Sp
 The **velocity** of the team (rough estimation): 30 story points  
 **Stories velocity** committed: 29  
 _**Comments**_:  
-Due to the fact that we didn’t give story points to the independent tasks as well (pipeline, orchestrator settings etc.) we didn’t manage to finish all the tasks as we initially planned. We will move the remaining tasks in the following sprint and treat them with high priority.  
+Due to the fact that we didn’t give story points to the independent tasks as well (pipeline, orchestrator settings etc.) we didn’t manage to finish all the tasks as we initially planned. We will move the remaining tasks (pipeline and some unit tests) in the following sprint and treat them with high priority.  
 
 ## Sprint retrospective
 
