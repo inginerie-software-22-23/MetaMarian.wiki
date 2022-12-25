@@ -8,6 +8,7 @@ User stories & acceptance criteria  can also be found in the tickets from the Sp
 **Sprint goal:** finish story 2 and the pipeline and implement stories 4, 5, 6, 8
 
 **Stories committed:** 3 stories + other independent tasks such as orchestrator settings  
+
 _**Comments**_:  
 We were unable to complete all of the tasks in this sprint due to deadline conflicts with other projects and poor time management. We will make sure to finish them within the next two weeks. We will move the remaining tasks in the following sprint and treat them with high priority.  
 
