@@ -25,3 +25,29 @@ b. Transactions: are integrated in the Robotic Enterprise Framework
 ![image](https://user-images.githubusercontent.com/40547787/213558675-bd5d21a6-163e-4198-9455-52593e20540b.png)
 ![image](https://user-images.githubusercontent.com/40547787/213558833-c8c7c4e9-8947-49d3-8dbd-c1b67fe4cf5f.png)
 
+
+## Interoperability
+
+&emsp; Interoperability is an important quality attribute for our project because our robot exchanges date with other systems which would normally be used by HR employees in order to do the same tasks more efficiently.
+For example, our robot interoperates with the following:
+    * * Excel – for saving important information about the new employees and retrieving it whenever necessary
+    * * Adobe Acrobat – to complete pdf files needed by the employees
+    * * Google Chrome – to interact with online platform which are useful for the new employees
+
+&esmp; ***Tactics***, divided in 2 categories:
+1. Locate
+a. Discover service: We use the appropriate attributes to locate each service depending on its type and the RPA activities we use. For example, we locate the services by: path (pdf), name (web browser), server and port (email).
+2. Manage interface
+a. Orchestrate: Our robot accomplishes complex task by interacting with multiple systems in a particular order. For example, in order to complete a pdf file requested by completing a form, the robot uses Chrome to get the form responses, Excel to read the data which will be written and Adobe Acrobat to actually complete the file. Complex interactions are split in multiple workflows, each responsible for interoperating with a certain service.
+b. Tailor interfaces:  The robot interacts can interact with a system in more than one way depending on the task it needs to accomplish and the employee for which it was triggered. The common components of the interactions are usually extracted in a different workflow.
+
+**Patterns**:
+&emsp; __Mediator__:  When the robot must interact with more than one system in order to accomplish a task, each interaction is extracted in a different workflow which are invoked by the workflow responsible for solving the task. The workflows have fewer dependencies and can be reused whenever needed.
+
+### Simple diagram:
+![image](https://user-images.githubusercontent.com/79357282/215175526-a75f2dd4-0236-4ee7-bfc0-c4b0f4d0fefa.png)
+
+### Detailed diagram:
+![image](https://user-images.githubusercontent.com/79357282/215175796-e076f128-c600-4a6b-a122-15279b850a82.png)
+
+
