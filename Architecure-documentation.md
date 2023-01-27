@@ -28,18 +28,19 @@ b. Transactions: are integrated in the Robotic Enterprise Framework
 
 ## Interoperability
 
-Interoperability is an important quality attribute for our project because our robot exchanges date with other systems which would normally be used by HR employees in order to do the same tasks more efficiently.
+&emsp; Interoperability is an important quality attribute for our project because our robot exchanges date with other systems which would normally be used by HR employees in order to do the same tasks more efficiently.
 For example, our robot interoperates with the following:
 * Excel – for saving important information about the new employees and retrieving it whenever necessary
 * Adobe Acrobat – to complete pdf files needed by the employees
 * Google Chrome – to interact with online platform which are useful for the new employees
 
-***Tactics***, divided in 2 categories:
-1. Locate
-a. Discover service: We use the appropriate attributes to locate each service depending on its type and the RPA activities we use. For example, we locate the services by: path (pdf), name (web browser), server and port (email).
+&emsp; **Tactics**, divided in 2 categories:
+1. Locate:
+    1. Discover service: We use the appropriate attributes to locate each service depending on its type and the RPA activities we use. For example, we 
+locate the services by: path (pdf), name (web browser), server and port (email).
 2. Manage interface
-a. Orchestrate: Our robot accomplishes complex task by interacting with multiple systems in a particular order. For example, in order to complete a pdf file requested by completing a form, the robot uses Chrome to get the form responses, Excel to read the data which will be written and Adobe Acrobat to actually complete the file. Complex interactions are split in multiple workflows, each responsible for interoperating with a certain service.
-b. Tailor interfaces:  The robot interacts can interact with a system in more than one way depending on the task it needs to accomplish and the employee for which it was triggered. The common components of the interactions are usually extracted in a different workflow.
+    1. Orchestrate: Our robot accomplishes complex task by interacting with multiple systems in a particular order. For example, in order to complete a pdf file requested by completing a form, the robot uses Chrome to get the form responses, Excel to read the data which will be written and Adobe Acrobat to actually complete the file. Complex interactions are split in multiple workflows, each responsible for interoperating with a certain service.
+    2. Tailor interfaces:  The robot interacts can interact with a system in more than one way depending on the task it needs to accomplish and the employee for which it was triggered. The common components of the interactions are usually extracted in a different workflow.
 
 **Patterns**:
 
