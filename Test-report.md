@@ -16,7 +16,7 @@ Thus testing becomes one of the most important quality attributes in our project
 
 &emsp; 2. For certain modules and functionalities we performed manual testing(make sure every point of the acceptance criteria is completed):
 
-&emsp;    a) The functionality that allows an employee to complete a **practice certificate** for the faculty was manually tested (the existence of the practice form was tested, the fact that the form respects the format was tested and the appearance of the link to the form in the email with information was checked):
+&emsp;    **a) The functionality that allows an employee to complete a practice certificate** for the faculty was manually tested (the existence of the practice form was tested, the fact that the form respects the format was tested and the appearance of the link to the form in the email with information was checked):
 
 **Practice certificate form:**
 
@@ -24,9 +24,12 @@ Thus testing becomes one of the most important quality attributes in our project
 ![image](https://user-images.githubusercontent.com/72489382/215321839-635fbf57-7fa6-45b7-898c-384145d2ecd3.png)
 ![image](https://user-images.githubusercontent.com/72489382/215321844-61aa20a8-1a7e-4ec7-bed8-336eadc2f05a.png)
 
-&emsp;    b) **The email received as a replay(contains the link to practice form):**
+**The email received as a replay(contains the link to practice form):**
 
 ![image](https://user-images.githubusercontent.com/72489382/215321949-d555a85c-3556-4ad0-b80c-56bb5130cbf2.png)
 
+&emsp;    **b) The email that triggered the robot was manually checked:**
+
+![image](https://user-images.githubusercontent.com/72489382/215322137-388b09fc-fc46-49e7-8084-2b7ec52cbb4d.png)
 
 
