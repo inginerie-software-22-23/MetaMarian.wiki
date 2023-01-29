@@ -10,11 +10,11 @@ Thus testing becomes one of the most important quality attributes in our project
 
 &emsp; **Create tests that cover your app​:**
 
-&emsp; 1. For testing more complex modules (workflows) we created unit tests (testing in which human error could have intervened, so that the errors are not noticed):
+&emsp; **1.** For testing more complex modules (workflows) we created unit tests (testing in which human error could have intervened, so that the errors are not noticed):
 
 ![image](https://user-images.githubusercontent.com/72489382/215321683-7eb8873b-3962-41c5-b758-5b36440d11fd.png)
 
-&emsp; 2. For certain modules and functionalities we performed manual testing(make sure every point of the acceptance criteria is completed):
+&emsp; **2.** For certain modules and functionalities we performed manual testing(make sure every point of the acceptance criteria is completed):
 
 &emsp;    **a) The functionality that allows an employee to complete a practice certificate** for the faculty was manually tested (the existence of the practice form was tested, the fact that the form respects the format was tested and the appearance of the link to the form in the email with information was checked):
 
@@ -45,3 +45,10 @@ Thus testing becomes one of the most important quality attributes in our project
 ![image](https://user-images.githubusercontent.com/72489382/215322309-5253c5c7-2948-4bc0-8d21-e9271819e3d3.png)
 ![image](https://user-images.githubusercontent.com/72489382/215322320-db54429f-6901-4fba-b39a-c50ef2255c77.png)
 
+
+&emsp; **3.** For integration testing we performed manual tests: We have manually tested the fact that if the email contains errors, the employee receives an email back informing him about the error(for example, if the email does not contain a pdf document attached, the employee will receive an email notifying him about this)
+
+![image](https://user-images.githubusercontent.com/72489382/215322467-f2c50857-c490-4846-9489-54a883c25998.png)
+
+
+&emsp; **Trace the non-functional requirements to (unit / integration) tests that validate the requirement​:**
