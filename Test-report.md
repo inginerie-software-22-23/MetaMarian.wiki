@@ -109,16 +109,14 @@ Thus testing becomes one of the most important quality attributes in our project
 <!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-454c6dc0-7fff-0659-a471-0aab8af9d29f"><div dir="ltr" style="margin-left:0pt;" align="left">
 
 Test Case Type | Test name | Description | Test step | Expected Result | Status 
-Functionality | GetFormResponses | Check if the last row of the PracticeForm Sheet contains the test data | -- | -- | Pass 
-Functionality | FillPracticeCertificate | Verifiy the existence of the file with the name given in test data (path variable) | -- | -- | Pass 
-Functionality | AssignMentor | Check if the given mentor for an employee is equal to the one provided in the test data and that the mentor becomes unavailable | -- | -- | Pass 
-Functionality | CheckContract | Verify the errorCode:
-errorCode = 0 => contract is correctly completed
-errorCode = 4 => contract is incomplete
- | -- | -- | Pass 
-Functionality | CreateAccountsForEmployee | Verify the existence of the confirmation emails from  Codecademy and Coursera (check the inbox for the given email) | -- | -- | Pass 
-Functionality | GetUsefulLinks | Verify if the output string is null or white space | -- | -- | Pass 
-Functionality | SendEmail | Check if the email with the test data is sent (checks the inbox for the given email) | -- | -- | Pass 
+-- | -- | -- | -- | -- | -- 
+Functionality | GetFormResponses | Check if the last row of the PracticeForm Sheet contains the test data | Assign data for  all the form fields & click the submit button | Last row of the PracticeForm Sheet contains the data provided | Pass 
+Functionality | FillPracticeCertificate | Verifiy the existence of the file with the name given in test data (path variable) | Assign data to path variable and email argument | File exists with the given name | Pass 
+Functionality | AssignMentor | Check if the given mentor for an employee is equal to the one provided in the test data and that the mentor becomes unavailable | Assign emails to employeeEmail and expectedMentor variables  | Employee has the  mentor provided in test data and the mentor is unavailable  | Pass 
+Functionality | CheckContract | Verify the errorCode: if errorCode = 0 => contract is correctly completed; if errorCode = 4 => contract is incomplete | Assign an email and a path for the email and pdf variables | Given a completed pdf => errorCode = 0; Given an incomplete pdf => errorCode = 4 | Pass 
+Functionality | CreateAccountsForEmployee | Verify the existence of the confirmation emails from  Codecademy and Coursera (check the inbox for the given email) | Assign data to email, lastName and firstName variables | The given email receives the confirmation email from both platforms | Pass 
+Functionality | GetUsefulLinks | Verify if the output string is null or white space | Store the output string in a variable | The output string shouldn’t be null or white space | Pass 
+Functionality | SendEmail | Check if the email with the test data is sent (checks the inbox for the given email) | Assign data to email address, subject and the text message variables  | The given email receives the email with the test data | Pass 
 
 </div><br /></b><!--EndFragment-->
 </body>
