@@ -51,4 +51,24 @@ Thus testing becomes one of the most important quality attributes in our project
 ![image](https://user-images.githubusercontent.com/72489382/215322467-f2c50857-c490-4846-9489-54a883c25998.png)
 
 
-&emsp; **Trace the non-functional requirements to (unit / integration) tests that validate the requirement​:**
+
+
+&emsp; **Trace the non-functional requirements to (unit / integration) tests that validate the requirement​:** 
+
+&emsp; To verify non-functional requirements, we performed manual testing:
+
+&emsp;    **1. Performance:** We checked manually that the robot performed the tasks in the required time and that the tasks were correctly solved.
+
+&emsp;    **2. Security:** We manually tested the fact that the robot detects ok emails from outside the organization, looking at the email sent by it as a reply.
+
+&emsp;    **3. Compatibility:** This was tested manually by running the project on multiple computers with Windows operating system.
+
+&emsp;    **4. Regulatory:** This has been tested both manually and automatically (we checked that the data is processed correctly).
+
+&emsp;    **5. Reliability:** The correctness of solving the tasks was checked both manually and automatically, and the speed of solving was tested manually (we compared the execution time with that of a human).
+
+&emsp;    **6. Usability:** We tested this manually (we started the robot to see that it works without user intervention).
+
+&emsp;    **7. Availability:** We checked this manually by starting the robot and letting it run for a long time.
+  
+&emsp;    **8. Integrity:** This has been tested both manually and automatically (we checked that the data is processed correctly and without being modified in the documents from which they were extracted).
