@@ -8,4 +8,4 @@ Thus testing becomes one of the most important quality attributes in our project
 
 ##  Test strategy description:
 
-&emsp; *** Create tests that cover your app​:**
+&emsp; ** *Create tests that cover your app​:**
