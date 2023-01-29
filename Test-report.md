@@ -1,5 +1,7 @@
 
 &emsp; Testability definition, in simple terms, is the scope of the ease/difficulty with which a system or software artifact can be tested. These artifacts include software modules, Unified Modeling Language models, requirements documents, and applications. Testability enables easy assessment and determining the overall efforts required to perform testing activities on the software, covering test duration, number of test cases, and scenarios. So, it’s an essential characteristic that should be considered at the planning and organizing testing stage.
+
 &emsp; The good functioning of our project is essential because it represents an automation of repetitive processes, automation that has the aim of reducing execution time and above all eliminating human error.
+
 &emsp; The possible existence of some operating errors would lead to major problems, more precisely to the incomplete or defective solving of the tasks, something that is being tried to be eliminated (we want to eliminate human error). 
 Thus testing becomes one of the most important quality attributes in our project. That's why we want the testing to be done as efficiently as possible (we want to do it as organized and as quickly as possible).
