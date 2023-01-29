@@ -7,3 +7,5 @@
 Thus testing becomes one of the most important quality attributes in our project. That's why we want the testing to be done as efficiently as possible (we want to do it as organized and as quickly as possible).
 
 ##  Test strategy description:
+
+&emsp; *** Create tests that cover your app​:**
