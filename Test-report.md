@@ -18,3 +18,6 @@ Thus testing becomes one of the most important quality attributes in our project
 
 &emsp;    a) The functionality that allows an employee to complete a practice certificate for the faculty was manually tested (the existence of the practice form was tested, the fact that the form respects the format was tested and the appearance of the link to the form in the email with information was checked):
 
+**Practice certificate form:**
+
+
