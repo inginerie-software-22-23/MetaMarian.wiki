@@ -20,7 +20,7 @@ We managed to finish all the remaining tasks and the committed ones, and so, to 
 What went well | What went not so well | Improvements
 -- | -- | --
 We managed to improve our time management | Unbalanced level of work | The team could discuss more about the division of tasks
-We worked together and communicated more efficiently (meetings) | The conventions were not fully respected(for example those related to naming of variables and this led to the appearance of integration errors) |  
+We worked together and communicated more efficiently (meetings) | The conventions were not fully respected(for example those related to naming of variables and this led to the appearance of integration errors) | The conventions could be discussed and established from the very beginning in much more detail
 We were able to synchronize our schedules better and allocate more time for the tasks in the first part of the sprint. | Some UI selectors were designed to work only on certain environments (disadvantage of UiPath) | We could take more time to learn about libraries that manage selectors
 
 </div><br /></b><!--EndFragment-->
