@@ -104,4 +104,22 @@ Thus testing becomes one of the most important quality attributes in our project
 
 
 ##  Description of how automatic tests work(**table 1**):
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-454c6dc0-7fff-0659-a471-0aab8af9d29f"><div dir="ltr" style="margin-left:0pt;" align="left">
 
+Test Case Type | Test name | Description | Test step | Expected Result | Status 
+Functionality | GetFormResponses | Check if the last row of the PracticeForm Sheet contains the test data | -- | -- | Pass 
+Functionality | FillPracticeCertificate | Verifiy the existence of the file with the name given in test data (path variable) | -- | -- | Pass 
+Functionality | AssignMentor | Check if the given mentor for an employee is equal to the one provided in the test data and that the mentor becomes unavailable | -- | -- | Pass 
+Functionality | CheckContract | Verify the errorCode:
+errorCode = 0 => contract is correctly completed
+errorCode = 4 => contract is incomplete
+ | -- | -- | Pass 
+Functionality | CreateAccountsForEmployee | Verify the existence of the confirmation emails from  Codecademy and Coursera (check the inbox for the given email) | -- | -- | Pass 
+Functionality | GetUsefulLinks | Verify if the output string is null or white space | -- | -- | Pass 
+Functionality | SendEmail | Check if the email with the test data is sent (checks the inbox for the given email) | -- | -- | Pass 
+
+</div><br /></b><!--EndFragment-->
+</body>
+</html>
