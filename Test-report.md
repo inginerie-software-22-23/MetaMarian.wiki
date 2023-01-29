@@ -32,4 +32,16 @@ Thus testing becomes one of the most important quality attributes in our project
 
 ![image](https://user-images.githubusercontent.com/72489382/215322137-388b09fc-fc46-49e7-8084-2b7ec52cbb4d.png)
 
+&emsp;    **c) The received email contains username and password to desired plaforms was manually checked:**
+
+![image](https://user-images.githubusercontent.com/72489382/215322262-6f7fe010-56ed-468b-b0e5-ecc7942b467c.png)
+
+&emsp;    **d) Also we manually checked that the employee can see in the received emails that different accounts have been created for him:**
+
+![image](https://user-images.githubusercontent.com/72489382/215322277-d8803f5a-635a-46a8-bfd2-ae7f88fdd0c5.png)
+
+&emsp;    **e) We manually checked that accounts was created:**
+
+![image](https://user-images.githubusercontent.com/72489382/215322309-5253c5c7-2948-4bc0-8d21-e9271819e3d3.png)
+![image](https://user-images.githubusercontent.com/72489382/215322320-db54429f-6901-4fba-b39a-c50ef2255c77.png)
 
