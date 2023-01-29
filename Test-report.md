@@ -80,7 +80,7 @@ Thus testing becomes one of the most important quality attributes in our project
 
 &emsp; **Trace functional requirements to test scenarios that validate the implementation​:**
 
-&emsp;     Functional requirements were tested automatically( check table1).
+&emsp;     Functional requirements were tested automatically( check **table 1**).
 
 &emsp; **Automated or a manual test procedure:**
 
@@ -102,4 +102,6 @@ Thus testing becomes one of the most important quality attributes in our project
 
 &emsp;     A relevant metric for our project is time duration: the robot manages to complete the tasks in approximately 4 minutes (more efficient than a person).
 
+
+##  Description of how automatic tests work(**table 1**):
 
