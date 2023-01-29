@@ -5,3 +5,5 @@
 
 &emsp; The possible existence of some operating errors would lead to major problems, more precisely to the incomplete or defective solving of the tasks, something that is being tried to be eliminated (we want to eliminate human error). 
 Thus testing becomes one of the most important quality attributes in our project. That's why we want the testing to be done as efficiently as possible (we want to do it as organized and as quickly as possible).
+
+##  Test strategy description:
