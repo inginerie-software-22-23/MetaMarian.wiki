@@ -72,3 +72,34 @@ Thus testing becomes one of the most important quality attributes in our project
 &emsp;    **7. Availability:** We checked this manually by starting the robot and letting it run for a long time.
   
 &emsp;    **8. Integrity:** This has been tested both manually and automatically (we checked that the data is processed correctly and without being modified in the documents from which they were extracted).
+
+
+&emsp; **Test that cannot be created:**
+
+&emsp;     We cannot verify the appearance of advertisements on the elearning sites where the robot creates accounts for new employees - the appearance of advertisements could lead to the incorrect operation of the robot, they may cover elements of interest to the robot (for example buttons).
+
+&emsp; **Trace functional requirements to test scenarios that validate the implementation​:**
+
+&emsp;     Functional requirements were tested automatically( check table1).
+
+&emsp; **Automated or a manual test procedure:**
+
+&emsp;     -Description of the automatic test procedure: each unit test sets some input data, calls the module (workflow) it tests, and then checks the result obtained by the module using the data it initially gave as input.
+
+&emsp;     -Example of where the manual test procedure was applied:  was made to verify that the robot interacted without problems with various external dependencies (eg a google form) and to verify that certain temporary data (eg the password for an account created for the employee on an elearning platform) arrived intact at the destination.
+
+&emsp; **Report on the security concerns that you have addressed in your implementation​:**
+
+&emsp;    -Our robot stores the credentials in assets in the orchestrator.
+
+&emsp;     -On github, our pipeline uses encrypted secrets.
+
+&emsp; **Report on the environments covered by your application:​**
+
+&emsp;     The project was created and tested to work as an application for an HR department.
+
+&emsp; **Relevant metric for our application:**
+
+&emsp;     A relevant metric for our project is time duration: the robot manages to complete the tasks in approximately 4 minutes (more efficient than a person).
+
+
