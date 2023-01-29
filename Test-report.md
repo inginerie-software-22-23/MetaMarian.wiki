@@ -8,4 +8,7 @@ Thus testing becomes one of the most important quality attributes in our project
 
 ##  Test strategy description:
 
-&emsp; ** *Create tests that cover your app​:**
+&emsp; **Create tests that cover your app​:**
+&emsp; 1. For testing more complex modules (workflows) we created unit tests (testing in which human error could have intervened, so that the errors are not noticed):
+
+![image](https://user-images.githubusercontent.com/72489382/215321683-7eb8873b-3962-41c5-b758-5b36440d11fd.png)
