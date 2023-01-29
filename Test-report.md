@@ -82,7 +82,7 @@ Thus testing becomes one of the most important quality attributes in our project
 
 &emsp;     Functional requirements were tested automatically( check **table 1**).
 
-### Automated or a manual test procedure:
+### Automated and manual test procedures:
 
 &emsp;     -Description of the automatic test procedure: each unit test sets some input data, calls the module (workflow) it tests, and then checks the result obtained by the module using the data it initially gave as input.
 
