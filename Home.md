@@ -29,7 +29,7 @@ Welcome to the proiect-inginerie-software-metamarian wiki! :robot:
 
 * [Final Demo](https://drive.google.com/drive/u/0/folders/1MYUXOBFFI-rRYf7bAQqJTdRiMhSUwiuC) 🎥 
 
-### 3 Best sprints
+###  Best 3 sprints
 
 1. [Sprint 3](https://github.com/inginerie-software-22-23/MetaMarian/wiki/Sprint-3-DEV)
 
